@@ -1,0 +1,590 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="bg-slate-900 text-white text-sm py-2 px-5">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-3">
+                <div class="flex flex-col md:flex-row gap-4 items-center">
+                    <span>
+                        <i class="fa-solid fa-envelope"></i>
+                        salma1234@gmail.com
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-phone"></i>
+                        0100-417-7165
+                    </span>
+                </div>
+                <div class="flex gap-4">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="bg-white py-6 ">
+        <div class="container mx-auto flex items-center justify-between px-5">
+
+            <h1 class="text-5xl font-bold text-green-500">
+                Zay
+            </h1>
+            <ul class="hidden md:flex gap-16 text-gray-500">
+                <li class="hover:text-green-500">Home</li>
+                <li class="hover:text-green-500">About</li>
+                <li class="hover:text-green-500">Shop</li>
+                <li class="hover:text-green-500">Contact</li>
+            </ul>
+            <div class="hidden md:flex gap-7 text-xl">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <button class="md:hidden text-3xl" id="menuShow">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="overlay" class="hidden fixed inset-0 bg-black/50 z-40">
+    </div>
+    <div id="sidebar"
+        class="fixed top-0 right-0 h-screen w-72 bg-white shadow-lg transform translate-x-full duration-300 z-50">
+        <div class="flex justify-between items-center p-5 border-b">
+            <h2 class="text-3xl font-bold text-green-500">
+                Zay
+            </h2>
+            <button id="closeBtn" class="text-4xl text-gray-700 hover:text-red-600">
+                &times;
+            </button>
+        </div>
+        <ul class="flex flex-col gap-8 p-5 text-2xl text-gray-600">
+            <li>
+                <a href="#" class="hover:text-green-500">
+                    Home
+                </a>
+            </li>
+            <li>
+                <a href="#" class="hover:text-green-500">
+                    About
+                </a>
+            </li>
+            <li>
+                <a href="#" class="hover:text-green-500">
+                    Shop
+                </a>
+            </li>
+            <li>
+                <a href="#" class="hover:text-green-500">
+                    Contact
+                </a>
+            </li>
+        </ul>
+        <div class="flex gap-8 text-2xl px-5 mt-5">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+    </div>
+
+    <div id="indicators-carousel" class="relative w-full" data-carousel="slide">
+
+
+        <div class="relative h-[500px] overflow-hidden">
+
+            <div class="duration-700 ease-in-out" data-carousel-item="active">
+                <div class="relative w-full h-full">
+
+                    <img src="banner_img_02.jpg" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+                    <div class="absolute inset-0 bg-black/30"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-10 text-white">
+                            <h1 class="text-5xl font-bold mb-4">hello</h1>
+                            <p class="text-lg max-w-xl">
+                                Discover amazing products with modern style and comfort
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <div class="relative w-full h-full">
+
+                    <img src="banner_img_03.jpg" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+                    <div class="absolute inset-0 bg-black/30"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-10 text-white">
+                            <h1 class="text-5xl font-bold mb-4">Collection</h1>
+                            <p class="text-lg max-w-xl">
+                                Lorem ipsum dolor sit amet.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <div class="relative w-full h-full">
+
+                    <img src="banner_img_02.jpg" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+                    <div class="absolute inset-0 bg-black/30"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-10 text-white">
+                            <h1 class="text-5xl font-bold mb-4"> Offers</h1>
+                            <p class="text-lg max-w-xl">
+                                Lorem ipsum dolor sit amet.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <div class="relative w-full h-full">
+
+                    <img src="banner_img_03.jpg" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+                    <div class="absolute inset-0 bg-black/30"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-10 text-white">
+                            <h1 class="text-5xl font-bold mb-4">Trendy</h1>
+                            <p class="text-lg max-w-xl">
+                                Lorem ipsum dolor sit amet.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <div class="relative w-full h-full">
+
+                    <img src="banner_img_02.jpg" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+                    <div class="absolute inset-0 bg-black/30"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-10 text-white">
+                            <h1 class="text-5xl font-bold mb-4">hi</h1>
+                            <p class="text-lg max-w-xl">
+                                Lorem ipsum dolor sit amet.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <div class="absolute z-30 flex items-center -translate-x-1/2 bottom-5 left-1/2">
+
+            <button type="button" class="w-6 h-1 mx-1 bg-green-500 rounded-sm" aria-current="true"
+                data-carousel-slide-to="0"></button>
+
+            <button type="button" class="w-6 h-1 mx-1 bg-green-500 hover:bg-green-500 transition"
+                data-carousel-slide-to="1"></button>
+
+            <button type="button" class="w-6 h-1 mx-1 bg-green-500 hover:bg-green-500 transition"
+                data-carousel-slide-to="2"></button>
+
+            <button type="button" class="w-6 h-1 mx-1 bg-green-500 hover:bg-green-500 transition"
+                data-carousel-slide-to="3"></button>
+            <button type="button" class="w-6 h-1 mx-1 bg-green-500 hover:bg-green-500 transition"
+                data-carousel-slide-to="4"></button>
+        </div>
+
+        <button type="button" class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4"
+            data-carousel-prev>
+            <span class="text-green-400 text-4xl">❮</span>
+        </button>
+
+        <button type="button" class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4"
+            data-carousel-next>
+            <span class="text-green-400 text-4xl">❯</span>
+        </button>
+
+    </div>
+    </div>
+    <section class="py-16 bg-white">
+
+
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-light text-gray-700 tracking-wide">
+                Categories of The Month
+            </h2>
+
+            <p class="text-gray-400 mt-3 max-w-2xl mx-auto text-sm leading-relaxed">
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+                laborum.
+            </p>
+        </div>
+
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 px-6">
+
+
+            <div class="text-center">
+                <div class="w-56 h-56 mx-auto rounded-full overflow-hidden bg-gray-100">
+                    <img src="banner_img_02.jpg" class="w-full h-full object-cover">
+                </div>
+
+                <h3 class="mt-5 text-base font-medium text-gray-700">
+                    Watches
+                </h3>
+
+                <button class="mt-3 px-5 py-1.5 text-sm bg-[#59ab6e] text-white rounded hover:bg-green-600 transition">
+                    Go Shop
+                </button>
+            </div>
+
+
+            <div class="text-center">
+                <div class="w-56 h-56 mx-auto rounded-full overflow-hidden bg-gray-100">
+                    <img src="banner_img_03.jpg" class="w-full h-full object-cover">
+                </div>
+
+                <h3 class="mt-5 text-base font-medium text-gray-700">
+                    Shoes
+                </h3>
+
+                <button class="mt-3 px-5 py-1.5 text-sm bg-[#59ab6e] text-white rounded hover:bg-green-600 transition">
+                    Go Shop
+                </button>
+            </div>
+
+            <div class="text-center">
+                <div class="w-56 h-56 mx-auto rounded-full overflow-hidden bg-gray-100">
+                    <img src="banner_img_02.jpg" class="w-full h-full object-cover">
+                </div>
+
+                <h3 class="mt-5 text-base font-medium text-gray-700">
+                    Accessories
+                </h3>
+
+                <button class="mt-3 px-5 py-1.5 text-sm bg-[#59ab6e] text-white rounded hover:bg-green-600 transition">
+                    Go Shop
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="featured-products bg-[#e9eef5] py-16">
+
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+
+                <h1 class="text-5xl font-medium mb-5">
+                    Featured Product
+                </h1>
+
+                <p class="text-gray-500 max-w-xl mx-auto leading-7">
+                    Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    pariatur. Excepteur sint occaecat cupidatat non proident.
+                </p>
+
+            </div>
+
+            <div class="flex flex-wrap justify-between gap-6">
+
+
+                <div class="bg-white shadow-sm flex-1 min-w-[300px] max-w-[340px]">
+
+                    <img src="banner_img_03.jpg" class="w-full">
+
+                    <div class="p-5">
+
+                        <div class="flex justify-between items-center mb-4">
+
+                            <div>
+                                <i class="fa-solid fa-star text-amber-400"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <span>$240.00</span>
+
+                        </div>
+
+                        <h2 class="text-4xl font-light mb-4">
+                            Gym Weight
+                        </h2>
+
+                        <p class="text-gray-600 leading-7 mb-5">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit,
+                            beatae quos, non earum?
+                        </p>
+
+                        <span class="text-gray-400">
+                            Reviews (24)
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-white shadow-sm flex-1 min-w-[300px] max-w-[340px]">
+
+                    <img src="banner_img_02.jpg" class="w-full">
+
+                    <div class="p-5">
+
+                        <div class="flex justify-between items-center mb-4">
+
+                            <div>
+                                <i class="fa-solid fa-star text-amber-400"></i>
+                                <i class="fa-solid fa-star text-amber-400"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <span>$180.00</span>
+
+                        </div>
+
+                        <h2 class="text-4xl font-light mb-4">
+                            Smart Watch
+                        </h2>
+
+                        <p class="text-gray-600 leading-7 mb-5">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit,
+                            beatae quos, non earum?
+                        </p>
+
+                        <span class="text-gray-400">
+                            Reviews (18)
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white shadow-sm flex-1 min-w-[300px] max-w-[340px]">
+
+                    <img src="banner_img_03.jpg" class="w-full">
+
+                    <div class="p-5">
+
+                        <div class="flex justify-between items-center mb-4">
+
+                            <div>
+                                <i class="fa-solid fa-star text-amber-400"></i>
+                                <i class="fa-solid fa-star text-amber-400"></i>
+                                <i class="fa-solid fa-star text-amber-400"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <span>$320.00</span>
+
+                        </div>
+
+                        <h2 class="text-4xl font-light mb-4">
+                            Camera
+                        </h2>
+
+                        <p class="text-gray-600 leading-7 mb-5">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit,
+                            beatae quos, non earum?
+                        </p>
+
+                        <span class="text-gray-400">
+                            Reviews (35)
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <footer class="bg-[#212934] text-white pt-16">
+
+        <div class="container mx-auto px-6">
+
+            <!-- Top -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+                <!-- Left -->
+                <div>
+
+                    <h2 class="text-3xl font-medium text-[#59AB6E] mb-6">
+                        Zay Shop
+                    </h2>
+
+                    <ul class="space-y-4">
+
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>123 dsryo'gffra 10660</span>
+                        </li>
+
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>010-041-77165</span>
+                        </li>
+
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>info@saloma.com</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Center -->
+                <div>
+
+                    <h2 class="text-3xl font-medium mb-6">
+                        Products
+                    </h2>
+
+                    <ul class="space-y-3">
+
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Luxury</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Sport Wear</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Men's Shoes</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Women's Shoes</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Popular Dress</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Gym Accessories</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Sport Shoes</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Right -->
+                <div>
+
+                    <h2 class="text-3xl font-medium mb-6">
+                        Further Info
+                    </h2>
+
+                    <ul class="space-y-3">
+
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Home</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">About Us</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Shop Locations</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">FAQs</a></li>
+                        <li><a href="#" class="hover:text-[#59AB6E] duration-300">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div
+                class="border-t border-[#2d343f] mt-14 py-8 flex flex-col md:flex-row justify-between items-center gap-6">
+
+                <!-- Social -->
+                <div class="flex gap-3">
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full border border-[#495057] flex items-center justify-center hover:bg-[#59AB6E] hover:border-[#59AB6E] duration-300">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full border border-[#495057] flex items-center justify-center hover:bg-[#59AB6E] hover:border-[#59AB6E] duration-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full border border-[#495057] flex items-center justify-center hover:bg-[#59AB6E] hover:border-[#59AB6E] duration-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#"
+                        class="w-10 h-10 rounded-full border border-[#495057] flex items-center justify-center hover:bg-[#59AB6E] hover:border-[#59AB6E] duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+                <!-- Subscribe -->
+                <div class="flex">
+
+                    <input type="email" placeholder="Email address"
+                        class="bg-transparent border border-[#495057] px-4 py-2 w-64 text-white outline-none placeholder:text-gray-400">
+
+                    <button class="bg-[#59AB6E] hover:bg-[#69BB7E] px-6 text-white">
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="bg-[#1D242D] py-6 mt-2">
+
+            <div class="container mx-auto px-6 text-gray-400 text-sm">
+                Copyright © 2021 Company Name | Designed by TemplateMo
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+        const menuShowElement = document.getElementById("menuShow");
+        const sidebarElement = document.getElementById("sidebar");
+        const closeElement = document.getElementById("closeBtn");
+        const overlayElement = document.getElementById("overlay");
+        menuShowElement.addEventListener("click", () => {
+            sidebarElement.classList.remove("translate-x-full");
+            overlayElement.classList.remove("hidden");
+        });
+
+        closeElement.addEventListener("click", () => {
+            sidebarElement.classList.add("translate-x-full");
+            overlayElement.classList.add("hidden");
+        });
+
+
+        overlayElement.addEventListener("click", () => {
+            sidebarElement.classList.add("translate-x-full");
+            overlayElement.classList.add("hidden");
+        });
+
+
+    </script>
+    <script src="flowbite.js"></script>
+</body>
+
+</html>
