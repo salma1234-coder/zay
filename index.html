@@ -166,6 +166,54 @@
             transition: all 0.3s ease;
         }
         
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        @media (min-width: 640px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .features-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        @media (min-width: 768px) {
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+        
+        @media (min-width: 768px) {
+            .contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
         .feature-card:hover {
             transform: translateY(-5px);
         }
@@ -235,6 +283,15 @@
             .offer-banner p {
                 font-size: 1rem;
             }
+            
+            .chat-window {
+                width: 300px;
+                height: 400px;
+            }
+            
+            .cart-sidebar, .wishlist-sidebar {
+                width: 85%;
+            }
         }
         
         @media (max-width: 480px) {
@@ -256,6 +313,69 @@
             
             .product-card:hover {
                 transform: none !important;
+            }
+            
+            .chat-widget {
+                bottom: 80px;
+                right: 15px;
+            }
+            
+            .chat-button {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+        
+        /* Large Screens */
+        @media (min-width: 1400px) {
+            .container {
+                max-width: 1400px;
+            }
+            
+            .product-card {
+                max-width: 380px;
+            }
+            
+            h1 {
+                font-size: 4rem;
+            }
+            
+            h2 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (min-width: 1600px) {
+            .container {
+                max-width: 1600px;
+            }
+            
+            .product-card {
+                max-width: 400px;
+            }
+        }
+        
+        /* Medium Screens */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .product-card {
+                max-width: 320px;
+                min-width: 280px;
+            }
+            
+            .nav-link {
+                font-size: 0.9rem;
+            }
+        }
+        
+        /* Tablet */
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .chat-window {
+                width: 320px;
+            }
+            
+            .cart-sidebar, .wishlist-sidebar {
+                width: 350px;
             }
         }
         
@@ -997,7 +1117,7 @@
                 <button class="filter-btn px-6 py-2 rounded-full border-2 border-gray-300 text-gray-600 hover:border-green-500 hover:text-green-500 transition focus:ring-4 focus:ring-gray-200" data-filter="accessories">Accessories</button>
             </div>
 
-            <div class="flex flex-wrap justify-between gap-6" id="productsGrid">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 px-10" id="productsGrid">
 
 
                 <div class="bg-white shadow-sm flex-1 min-w-[300px] max-w-[340px] product-card fade-in" data-category="electronics">
@@ -1119,33 +1239,76 @@
     </section>
     
     <!-- Special Offers Banner -->
-    <section class="offer-banner py-16 text-white">
-        <div class="container mx-auto px-6 text-center fade-in">
-            <h2 class="text-5xl font-bold mb-4">Special Offer!</h2>
-            <p class="text-xl mb-6 opacity-90">Get up to 50% off on selected items</p>
-            
-            <div class="countdown-timer" id="countdownTimer">
-                <div class="countdown-item">
-                    <div class="countdown-number" id="days">00</div>
-                    <div class="countdown-label">Days</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-number" id="hours">00</div>
-                    <div class="countdown-label">Hours</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-number" id="minutes">00</div>
-                    <div class="countdown-label">Minutes</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-number" id="seconds">00</div>
-                    <div class="countdown-label">Seconds</div>
+    <section class="offer-banner py-20 text-white">
+        <div class="container mx-auto px-6 fade-in">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-bold mb-4">Special Offer!</h2>
+                <p class="text-xl mb-6 opacity-90">Get up to 50% off on selected items</p>
+                
+                <div class="countdown-timer" id="countdownTimer">
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="days">00</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="hours">00</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="minutes">00</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="seconds">00</div>
+                        <div class="countdown-label">Seconds</div>
+                    </div>
                 </div>
             </div>
             
-            <button class="bg-white text-green-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition pulse-animation mt-6">
-                Shop Now
-            </button>
+            <!-- Offer Products -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6 text-center hover:bg-white/30 transition">
+                    <img src="banner_img_03.jpg" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Smart Watch Pro</h3>
+                    <div class="flex justify-center items-center gap-3 mb-3">
+                        <span class="text-2xl font-bold">$89.99</span>
+                        <span class="text-lg line-through opacity-70">$179.99</span>
+                    </div>
+                    <button class="w-full bg-yellow-400 text-gray-900 px-6 py-2 rounded-lg font-bold hover:bg-yellow-300 transition">
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6 text-center hover:bg-white/30 transition">
+                    <img src="banner_img_02.jpg" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Designer Bag</h3>
+                    <div class="flex justify-center items-center gap-3 mb-3">
+                        <span class="text-2xl font-bold">$129.99</span>
+                        <span class="text-lg line-through opacity-70">$259.99</span>
+                    </div>
+                    <button class="w-full bg-yellow-400 text-gray-900 px-6 py-2 rounded-lg font-bold hover:bg-yellow-300 transition">
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="bg-white/20 backdrop-blur-sm rounded-xl p-6 text-center hover:bg-white/30 transition">
+                    <img src="banner_img_03.jpg" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Wireless Headphones</h3>
+                    <div class="flex justify-center items-center gap-3 mb-3">
+                        <span class="text-2xl font-bold">$49.99</span>
+                        <span class="text-lg line-through opacity-70">$99.99</span>
+                    </div>
+                    <button class="w-full bg-yellow-400 text-gray-900 px-6 py-2 rounded-lg font-bold hover:bg-yellow-300 transition">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="bg-yellow-400 text-gray-900 px-10 py-4 rounded-full font-bold hover:bg-yellow-300 transition pulse-animation shadow-lg">
+                    Shop All Deals
+                </button>
+            </div>
         </div>
     </section>
     
@@ -1161,7 +1324,7 @@
                 </p>
             </div>
             
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="features-grid">
                 <div class="text-center feature-card fade-in">
                     <div class="w-16 h-16 mx-auto bg-green-100 rounded-full flex items-center justify-center mb-4">
                         <i class="fa-solid fa-truck text-2xl text-green-600"></i>
@@ -1277,27 +1440,22 @@
     </section>
     
     <!-- About Us Section -->
-    <section class="py-16 bg-white">
+    <section class="py-10 bg-white">
         <div class="container mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <div class="fade-in card-3d">
-                    <div class="card-3d-inner bg-white p-8 rounded-lg shadow-lg">
-                        <h2 class="text-4xl font-light text-gray-700 tracking-wide mb-6">
-                            About <span class="gradient-text font-bold">Zay Shop</span>
-                        </h2>
-                        <p class="text-gray-600 leading-7 mb-4">
-                            Welcome to Zay Shop, your premier destination for quality products and exceptional shopping experience. Since our establishment, we have been committed to providing our customers with the best products at competitive prices.
-                        </p>
-                        <p class="text-gray-600 leading-7 mb-6">
-                            Our mission is to make online shopping easy, enjoyable, and accessible to everyone. We carefully curate our collection to ensure that every product meets our high standards of quality and style.
-                        </p>
-                        <button class="bg-[#59ab6e] text-white px-6 py-2 rounded btn-primary">
-                            Learn More
-                        </button>
-                    </div>
-                </div>
-                <div class="fade-in">
-                    <img src="banner_img_02.jpg" class="w-full rounded-lg shadow-lg parallax" style="background-attachment: fixed;">
+            <div class="max-w-3xl mx-auto fade-in card-3d">
+                <div class="card-3d-inner bg-white p-6 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-light text-gray-700 tracking-wide mb-4">
+                        About <span class="gradient-text font-bold">Zay Shop</span>
+                    </h2>
+                    <p class="text-gray-600 leading-6 mb-3 text-sm">
+                        Welcome to Zay Shop, your premier destination for quality products and exceptional shopping experience. Since our establishment, we have been committed to providing our customers with the best products at competitive prices.
+                    </p>
+                    <p class="text-gray-600 leading-6 mb-4 text-sm">
+                        Our mission is to make online shopping easy, enjoyable, and accessible to everyone. We carefully curate our collection to ensure that every product meets our high standards of quality and style.
+                    </p>
+                    <button class="bg-[#59ab6e] text-white px-5 py-2 rounded btn-primary text-sm">
+                        Learn More
+                    </button>
                 </div>
             </div>
         </div>
@@ -1315,7 +1473,7 @@
                 </p>
             </div>
             
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="contact-grid">
                 <div class="fade-in">
                     <form class="space-y-4">
                         <div>
@@ -1340,44 +1498,52 @@
                     </form>
                 </div>
                 
-                <div class="space-y-6 fade-in">
-                    <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
-                            <i class="fa-solid fa-location-dot text-green-600"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-gray-700 mb-1">Address</h4>
-                            <p class="text-gray-600 text-sm">123 Main Street, Cairo, Egypt</p>
-                        </div>
-                    </div>
-                    
-                    <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
-                            <i class="fa-solid fa-phone text-green-600"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-gray-700 mb-1">Phone</h4>
-                            <p class="text-gray-600 text-sm">+20 100 417 7165</p>
+                <div class="space-y-4 fade-in">
+                    <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-location-dot text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-700 mb-1">Address</h4>
+                                <p class="text-gray-600 text-sm">123 Main Street, Cairo, Egypt</p>
+                            </div>
                         </div>
                     </div>
                     
-                    <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
-                            <i class="fa-solid fa-envelope text-green-600"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-gray-700 mb-1">Email</h4>
-                            <p class="text-gray-600 text-sm">info@zayshop.com</p>
+                    <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-phone text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-700 mb-1">Phone</h4>
+                                <p class="text-gray-600 text-sm">+20 100 417 7165</p>
+                            </div>
                         </div>
                     </div>
                     
-                    <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
-                            <i class="fa-solid fa-clock text-green-600"></i>
+                    <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-envelope text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-700 mb-1">Email</h4>
+                                <p class="text-gray-600 text-sm">info@zayshop.com</p>
+                            </div>
                         </div>
-                        <div>
-                            <h4 class="font-semibold text-gray-700 mb-1">Working Hours</h4>
-                            <p class="text-gray-600 text-sm">Mon - Sat: 9:00 AM - 8:00 PM</p>
+                    </div>
+                    
+                    <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-clock text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-700 mb-1">Working Hours</h4>
+                                <p class="text-gray-600 text-sm">Mon - Sat: 9:00 AM - 8:00 PM</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1395,7 +1561,7 @@
         <div class="container mx-auto px-6">
 
             <!-- Top -->
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="footer-grid">
 
                 <!-- Left -->
                 <div>
